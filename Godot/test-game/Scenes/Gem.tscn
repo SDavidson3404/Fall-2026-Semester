@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://m5phc8ijdynf"]
+
+[ext_resource type="Texture2D" uid="uid://ci5o5kln3m350" path="res://Images/gem.webp" id="1_klo45"]
+[ext_resource type="Script" uid="uid://cy5yvh4e0qym5" path="res://Scenes/gem.gd" id="1_ope6i"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ope6i"]
+radius = 144.91089
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ope6i"]
+load_path = "res://.godot/imported/particle.png-85c50a71359344407ae5b7f994d28623.ctex"
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ope6i"]
+lifetime_randomness = 0.54
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 1.0
+gravity = Vector3(0, 98, 0)
+turbulence_enabled = true
+
+[node name="Gem" type="Node2D" unique_id=525070084]
+script = ExtResource("1_ope6i")
+
+[node name="Gem" type="Area2D" parent="." unique_id=295529228]
+position = Vector2(3.0517578e-05, -3.0517578e-05)
+scale = Vector2(0.16561943, 0.16561943)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gem" unique_id=765390971]
+shape = SubResource("CircleShape2D_ope6i")
+
+[node name="Sprite2D" type="Sprite2D" parent="Gem" unique_id=750572718]
+texture = ExtResource("1_klo45")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1516989840]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Node2D" unique_id=2135488883]
+emitting = false
+amount_ratio = 0.6509
+sub_emitter = NodePath(".")
+texture = SubResource("CompressedTexture2D_ope6i")
+lifetime = 1.91
+one_shot = true
+speed_scale = 4.16
+explosiveness = 0.11
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_ope6i")
+
+[connection signal="body_entered" from="Gem" to="." method="_on_body_entered"]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bqgjgdc4m1wwf"]
+
+[ext_resource type="Texture2D" uid="uid://exmwpujvcekr" path="res://Images/Gremlin.jpg" id="1_k27lf"]
+[ext_resource type="Script" uid="uid://c1vhq3tm72f4q" path="res://Scenes/grerrmlin.gd" id="1_st0vl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k27lf"]
+radius = 44.04543
+
+[node name="Greamlin" type="Node2D" unique_id=1610913288]
+script = ExtResource("1_st0vl")
+
+[node name="Grerrmlin" type="Area2D" parent="." unique_id=1964653948]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grerrmlin" unique_id=285107656]
+shape = SubResource("CircleShape2D_k27lf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Grerrmlin" unique_id=1922488532]
+scale = Vector2(0.04126166, 0.04126166)
+texture = ExtResource("1_k27lf")
+
+[connection signal="body_entered" from="Grerrmlin" to="." method="_on_body_entered"]
