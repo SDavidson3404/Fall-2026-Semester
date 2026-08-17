@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://exmwpujvcekr" path="res://Images/Gremlin.jpg" id="1_k27lf"]
 [ext_resource type="Script" uid="uid://c1vhq3tm72f4q" path="res://Scenes/grerrmlin.gd" id="1_st0vl"]
+[ext_resource type="AudioStream" uid="uid://c3t5y2soe3tj2" path="res://Audio/Lego yoda death sound.mp3" id="3_kmb36"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_k27lf"]
 radius = 44.04543
@@ -17,5 +18,8 @@ shape = SubResource("CircleShape2D_k27lf")
 [node name="Sprite2D" type="Sprite2D" parent="Grerrmlin" unique_id=1922488532]
 scale = Vector2(0.04126166, 0.04126166)
 texture = ExtResource("1_k27lf")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Grerrmlin" unique_id=1450430612]
+stream = ExtResource("3_kmb36")
 
 [connection signal="body_entered" from="Grerrmlin" to="." method="_on_body_entered"]

@@ -1,13 +1,15 @@
 extends Node2D
 class_name Gremlin
 
-const SPEED: int = 50 # Speed Characteristic
-var target: Character # The target (player)
+const SPEED: int = 70 # Speed Characteristic
+var target # The target (player)
+@onready var audio_stream_player_2d: AudioStreamPlayer2D = $Grerrmlin/AudioStreamPlayer2D
 
 # Runs on touching gremlin
 func _on_body_entered(body: Node2D) -> void:
 	# Checks if body is player
 	if body.is_in_group("Player"):
+		audio_stream_player_2d.play()
 		# Runs die script
 		body.die()
 

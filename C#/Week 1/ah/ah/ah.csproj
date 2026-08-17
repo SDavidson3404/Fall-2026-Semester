@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\Sydney Davidson\Documents\GitHub\Fall-2026-Semester\C#\Week 1\Create and run a modern C# console application.cs" Link="Create and run a modern C# console application.cs" />
+  </ItemGroup>
+
+</Project>

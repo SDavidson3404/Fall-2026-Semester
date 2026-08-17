@@ -3,12 +3,9 @@
 [ext_resource type="Script" uid="uid://ctnunbykjqrnl" path="res://Scenes/character.gd" id="1_4xruw"]
 [ext_resource type="Script" uid="uid://dl7cr2xpj7lqm" path="res://Scenes/main_scene.gd" id="1_5p0eq"]
 [ext_resource type="Texture2D" uid="uid://x6wpihi0ay4r" path="res://Images/Lil-Guy.png" id="1_t33is"]
+[ext_resource type="PackedScene" uid="uid://7cu6h0p55h5" path="res://Scenes/wall.tscn" id="2_x2kcs"]
 [ext_resource type="PackedScene" uid="uid://m5phc8ijdynf" path="res://Scenes/Gem.tscn" id="5_6bry8"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_fnnny"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_her67"]
-size = Vector2(100, 731)
+[ext_resource type="PackedScene" uid="uid://bqgjgdc4m1wwf" path="res://Scenes/grerrmlin.tscn" id="6_x2kcs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fnnny"]
 size = Vector2(85, 85)
@@ -54,73 +51,60 @@ _data = {
 [node name="Node2D" type="Node2D" unique_id=687041793]
 script = ExtResource("1_5p0eq")
 
-[node name="Walls" type="Node2D" parent="." unique_id=325217159]
+[node name="Walls" type="Node2D" parent="." unique_id=491219202]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="Walls" unique_id=188710503]
+[node name="Wall" parent="Walls" unique_id=259997789 instance=ExtResource("2_x2kcs")]
+position = Vector2(-1239, 4880.9995)
+scale = Vector2(67.9357, 551.9014)
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="Walls/StaticBody2D" unique_id=944936127]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-573, 35.000004)
-scale = Vector2(99.999954, 731)
-mesh = SubResource("BoxMesh_fnnny")
+[node name="Wall2" parent="Walls" unique_id=100678419 instance=ExtResource("2_x2kcs")]
+position = Vector2(1228.0001, 4894)
+scale = Vector2(67.9357, 551.9014)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/StaticBody2D" unique_id=1791668697]
-position = Vector2(-573.5, 29.5)
-shape = SubResource("RectangleShape2D_her67")
-
-[node name="StaticBody2D2" type="StaticBody2D" parent="Walls" unique_id=636399009]
-position = Vector2(1150, -10)
-
-[node name="MeshInstance2D" type="MeshInstance2D" parent="Walls/StaticBody2D2" unique_id=1928784829]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-573, 33.499985)
-scale = Vector2(99.999954, 731)
-mesh = SubResource("BoxMesh_fnnny")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/StaticBody2D2" unique_id=405235094]
-position = Vector2(-573.5, 29.5)
-shape = SubResource("RectangleShape2D_her67")
-
-[node name="StaticBody2D3" type="StaticBody2D" parent="Walls" unique_id=311081969]
-position = Vector2(71, 227)
+[node name="Wall3" parent="Walls" unique_id=1113757116 instance=ExtResource("2_x2kcs")]
+position = Vector2(47.999996, -961.0001)
 rotation = 1.5707964
-scale = Vector2(0.9457588, 2.0105932)
+scale = Vector2(67.9357, 551.9014)
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="Walls/StaticBody2D3" unique_id=459290454]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-573, 33.499985)
-scale = Vector2(99.999954, 731)
-mesh = SubResource("BoxMesh_fnnny")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/StaticBody2D3" unique_id=1140321597]
-position = Vector2(-573.5, 29.5)
-shape = SubResource("RectangleShape2D_her67")
-
-[node name="StaticBody2D4" type="StaticBody2D" parent="Walls" unique_id=2082637846]
-position = Vector2(57, 889)
+[node name="Wall4" parent="Walls" unique_id=459808376 instance=ExtResource("2_x2kcs")]
+position = Vector2(5637, 873.00006)
 rotation = 1.5707964
-scale = Vector2(0.9457588, 2.0105932)
+scale = Vector2(67.9357, 551.9014)
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="Walls/StaticBody2D4" unique_id=466934989]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-573, 33.499985)
-scale = Vector2(99.999954, 731)
-mesh = SubResource("BoxMesh_fnnny")
+[node name="Wall5" parent="Walls" unique_id=1722022513 instance=ExtResource("2_x2kcs")]
+position = Vector2(-5672, 883)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/StaticBody2D4" unique_id=919151831]
-position = Vector2(-573.5, 29.5)
-shape = SubResource("RectangleShape2D_her67")
+[node name="Wall6" parent="Walls" unique_id=20333308 instance=ExtResource("2_x2kcs")]
+position = Vector2(5193, 2449)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
 
-[node name="Score" type="Label" parent="." unique_id=885472583]
-offset_left = -567.0
-offset_top = -313.0
-offset_right = -382.0
-offset_bottom = -261.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_font_sizes/font_size = 27
-text = "Score: X"
+[node name="Wall7" parent="Walls" unique_id=39179276 instance=ExtResource("2_x2kcs")]
+position = Vector2(-5279.0005, 4069)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1067386205]
+[node name="Wall8" parent="Walls" unique_id=666876997 instance=ExtResource("2_x2kcs")]
+position = Vector2(5652.999, 7582.001)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
+
+[node name="Wall9" parent="Walls" unique_id=1788468985 instance=ExtResource("2_x2kcs")]
+position = Vector2(-5250.9995, 5699.0005)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
+
+[node name="Wall10" parent="Walls" unique_id=258289674 instance=ExtResource("2_x2kcs")]
+position = Vector2(-5644, 7573)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
+
+[node name="Wall11" parent="Walls" unique_id=1216766375 instance=ExtResource("2_x2kcs")]
+position = Vector2(-8.999023, 10790)
+rotation = 1.5707964
+scale = Vector2(67.9357, 551.9014)
 
 [node name="Start" type="Button" parent="." unique_id=559494284]
 offset_left = -73.0
@@ -132,6 +116,25 @@ text = "Start"
 
 [node name="Character" type="CharacterBody2D" parent="." unique_id=1141527913]
 script = ExtResource("1_4xruw")
+
+[node name="Restart" type="Node2D" parent="Character" unique_id=975814215]
+visible = false
+
+[node name="Restart" type="Button" parent="Character/Restart" unique_id=1793255384]
+offset_left = -109.0
+offset_top = -37.0
+offset_right = 109.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 60
+text = "Restart"
+
+[node name="Label" type="Label" parent="Character/Restart" unique_id=350717864]
+offset_left = -103.0
+offset_top = -125.0
+offset_right = 104.0
+offset_bottom = -56.0
+theme_override_font_sizes/font_size = 50
+text = "You lost."
 
 [node name="Lil\' Guy" type="Sprite2D" parent="Character" unique_id=1857938112]
 position = Vector2(0, 3)
@@ -145,41 +148,62 @@ shape = SubResource("RectangleShape2D_fnnny")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Character" unique_id=1188504938]
 libraries/ = SubResource("AnimationLibrary_x2kcs")
 
-[node name="Pickups" type="Node2D" parent="." unique_id=1680252160]
+[node name="Camera2D" type="Camera2D" parent="Character" unique_id=1067386205]
 
-[node name="Gem" parent="Pickups" unique_id=525070084 instance=ExtResource("5_6bry8")]
+[node name="Score" type="Label" parent="Character" unique_id=885472583]
+offset_left = -567.0
+offset_top = -313.0
+offset_right = -382.0
+offset_bottom = -261.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 27
+text = "Score: X"
+
+[node name="Gems" type="Node2D" parent="." unique_id=1680252160]
+
+[node name="Gem" parent="Gems" unique_id=525070084 instance=ExtResource("5_6bry8")]
 position = Vector2(467, -191)
 
-[node name="GemTimer" type="Timer" parent="Pickups" unique_id=278006840]
-wait_time = 7.0
-autostart = true
+[node name="Gem2" parent="Gems" unique_id=329773910 instance=ExtResource("5_6bry8")]
+position = Vector2(-15, 269)
+
+[node name="Gem3" parent="Gems" unique_id=451644756 instance=ExtResource("5_6bry8")]
+position = Vector2(443, 1666)
+
+[node name="Gem4" parent="Gems" unique_id=540269992 instance=ExtResource("5_6bry8")]
+position = Vector2(-436, 3258)
+
+[node name="Gem5" parent="Gems" unique_id=1651122257 instance=ExtResource("5_6bry8")]
+position = Vector2(-424, 4938)
+
+[node name="Gem6" parent="Gems" unique_id=610790204 instance=ExtResource("5_6bry8")]
+position = Vector2(-348, 4936)
+
+[node name="Gem7" parent="Gems" unique_id=992494859 instance=ExtResource("5_6bry8")]
+position = Vector2(-389, 4860)
+
+[node name="Gem8" parent="Gems" unique_id=636197786 instance=ExtResource("5_6bry8")]
+position = Vector2(-389, 6643)
+
+[node name="Gem9" parent="Gems" unique_id=416003228 instance=ExtResource("5_6bry8")]
+position = Vector2(-362, 9929)
+
+[node name="Gem10" parent="Gems" unique_id=351566623 instance=ExtResource("5_6bry8")]
+position = Vector2(-362, 9929)
+
+[node name="Gem11" parent="Gems" unique_id=1573486268 instance=ExtResource("5_6bry8")]
+position = Vector2(-11, 9924)
+
+[node name="Gem12" parent="Gems" unique_id=163369443 instance=ExtResource("5_6bry8")]
+position = Vector2(123, 9935)
+
+[node name="Gem13" parent="Gems" unique_id=297003623 instance=ExtResource("5_6bry8")]
+position = Vector2(-198, 9929)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=719926162]
 
-[node name="Timer" type="Timer" parent="Enemies" unique_id=1246551574]
-wait_time = 15.0
-autostart = true
-
-[node name="Restart" type="Node2D" parent="." unique_id=975814215]
-visible = false
-
-[node name="Restart" type="Button" parent="Restart" unique_id=1793255384]
-offset_left = -109.0
-offset_top = -37.0
-offset_right = 109.0
-offset_bottom = 54.0
-theme_override_font_sizes/font_size = 60
-text = "Restart"
-
-[node name="Label" type="Label" parent="Restart" unique_id=350717864]
-offset_left = -103.0
-offset_top = -125.0
-offset_right = 104.0
-offset_bottom = -56.0
-theme_override_font_sizes/font_size = 50
-text = "You lost."
+[node name="Greamlin" parent="Enemies" unique_id=1610913288 instance=ExtResource("6_x2kcs")]
+position = Vector2(-493, -211)
 
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
-[connection signal="timeout" from="Pickups/GemTimer" to="." method="_on_gem_timer_timeout"]
-[connection signal="timeout" from="Enemies/Timer" to="." method="_on_timer_timeout"]
-[connection signal="pressed" from="Restart/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Character/Restart/Restart" to="." method="_on_restart_pressed"]
