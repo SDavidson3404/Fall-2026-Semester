@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bqc663yq6h1qd"]
+
+[ext_resource type="Texture2D" uid="uid://bskb3sh12ig8r" path="res://Images/Card Frame.png" id="1_ghhbm"]
+[ext_resource type="Script" uid="uid://b2ocsfu1iofqo" path="res://Cards/Card.gd" id="1_jm7q4"]
+
+[node name="Card" type="Node2D" unique_id=1695785846]
+script = ExtResource("1_jm7q4")
+
+[node name="CardFrame" type="Sprite2D" parent="." unique_id=1224969185]
+texture = ExtResource("1_ghhbm")
+
+[node name="Ability 1" type="Label" parent="." unique_id=1862490199]
+visible = false
+offset_left = -211.0
+offset_top = 94.0
+offset_right = -107.0
+offset_bottom = 145.0
+theme_override_font_sizes/font_size = 37
+
+[node name="Ability 2" type="Label" parent="." unique_id=309702002]
+visible = false
+offset_left = -211.0
+offset_top = 160.0
+offset_right = -107.0
+offset_bottom = 211.0
+theme_override_font_sizes/font_size = 37
+
+[node name="Ability 3" type="Label" parent="." unique_id=927316196]
+visible = false
+offset_left = -211.0
+offset_top = 231.0
+offset_right = -107.0
+offset_bottom = 282.0
+theme_override_font_sizes/font_size = 37
+
+[node name="Name" type="Label" parent="." unique_id=1336298750]
+offset_left = -240.0
+offset_top = -431.0
+offset_right = -136.0
+offset_bottom = -380.0
+theme_override_font_sizes/font_size = 37
+text = "Flying"
+
+[node name="Power" type="Label" parent="." unique_id=552226172]
+offset_left = 101.0
+offset_top = 352.0
+offset_right = 205.0
+offset_bottom = 403.0
+theme_override_font_sizes/font_size = 44
+text = "10"
+
+[node name="Toughness" type="Label" parent="." unique_id=1989993356]
+offset_left = 179.0
+offset_top = 352.0
+offset_right = 283.0
+offset_bottom = 413.0
+theme_override_font_sizes/font_size = 44
+text = "10"
+
+[node name="Cost" type="Label" parent="." unique_id=2001524899]
+offset_left = 195.0
+offset_top = -430.0
+offset_right = 299.0
+offset_bottom = -379.0
+theme_override_font_sizes/font_size = 37
+text = "10"
+
+[node name="Type" type="Label" parent="." unique_id=801263998]
+offset_left = -245.0
+offset_top = 9.0
+offset_right = -141.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 37
+text = "10"

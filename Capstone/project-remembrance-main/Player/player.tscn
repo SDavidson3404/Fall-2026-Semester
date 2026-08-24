@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://b0urdrd2jsvr0"]
+
+[ext_resource type="Script" uid="uid://cvc65bry14kox" path="res://Battlefield/player_1.gd" id="1_4ntmi"]
+[ext_resource type="PackedScene" uid="uid://bqc663yq6h1qd" path="res://Cards/CardFrame.tscn" id="1_l8h54"]
+
+[node name="Player" type="Node2D" unique_id=1750593131]
+script = ExtResource("1_4ntmi")
+
+[node name="Cards" type="Node2D" parent="." unique_id=1139479045]
+
+[node name="Card1" parent="Cards" unique_id=1695785846 instance=ExtResource("1_l8h54")]
+visible = false
+position = Vector2(12, -938)
+rotation = 1.5707964
+
+[node name="Button" type="Button" parent="Cards/Card1" unique_id=1028423199]
+visible = false
+offset_left = -183.00003
+offset_top = -706.0
+offset_right = 175.99997
+offset_bottom = -561.0
+theme_override_font_sizes/font_size = 100
+text = "Defend"
+
+[node name="Card2" parent="Cards" unique_id=1462762250 instance=ExtResource("1_l8h54")]
+visible = false
+position = Vector2(12, -301)
+rotation = 1.5707964
+
+[node name="Button" type="Button" parent="Cards/Card2" unique_id=308406684]
+visible = false
+offset_left = -183.00003
+offset_top = -706.0
+offset_right = 175.99997
+offset_bottom = -561.0
+theme_override_font_sizes/font_size = 100
+text = "Defend"
+
+[node name="Card3" parent="Cards" unique_id=1827379491 instance=ExtResource("1_l8h54")]
+visible = false
+position = Vector2(12, 336)
+rotation = 1.5707964
+
+[node name="Button" type="Button" parent="Cards/Card3" unique_id=1812394586]
+visible = false
+offset_left = -183.00003
+offset_top = -706.0
+offset_right = 175.99997
+offset_bottom = -561.0
+theme_override_font_sizes/font_size = 100
+text = "Defend"
+
+[node name="Card4" parent="Cards" unique_id=484633085 instance=ExtResource("1_l8h54")]
+visible = false
+position = Vector2(12, 961)
+rotation = 1.5707964
+
+[node name="Button" type="Button" parent="Cards/Card4" unique_id=562272213]
+visible = false
+offset_left = -183.00003
+offset_top = -706.0
+offset_right = 175.99997
+offset_bottom = -561.0
+theme_override_font_sizes/font_size = 100
+text = "Defend"
+
+[node name="Health" type="Label" parent="." unique_id=1506896847]
+offset_left = -597.0
+offset_top = -1262.0
+offset_right = -384.0
+offset_bottom = -1166.0
+rotation = 1.5707964
+theme_override_font_sizes/font_size = 70
+text = "HP: 10"
+
+[node name="Mana" type="Label" parent="." unique_id=115342069]
+offset_left = -597.0
+offset_top = 1085.0
+offset_right = -384.0
+offset_bottom = 1181.0
+rotation = 1.5707964
+theme_override_font_sizes/font_size = 70
+text = "MP: 0"
+
+[connection signal="pressed" from="Cards/Card1/Button" to="." method="_on_button_pressed" binds= [1]]
+[connection signal="pressed" from="Cards/Card2/Button" to="." method="_on_button_pressed" binds= [2]]
+[connection signal="pressed" from="Cards/Card3/Button" to="." method="_on_button_pressed" binds= [3]]
+[connection signal="pressed" from="Cards/Card4/Button" to="." method="_on_button_pressed" binds= [4]]

@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://y7mjdah6c6k"]
+
+[ext_resource type="Script" uid="uid://bppb8x1gybvws" path="res://Battlefield/battlefield.gd" id="1_sbhdg"]
+[ext_resource type="PackedScene" uid="uid://b0urdrd2jsvr0" path="res://Player/player.tscn" id="2_u5mqg"]
+
+[node name="Battlefield" type="Node2D" unique_id=1396217651]
+script = ExtResource("1_sbhdg")
+
+[node name="Player" parent="." unique_id=1897795486 instance=ExtResource("2_u5mqg")]
+position = Vector2(-1662, -10)
+
+[node name="Player2" parent="." unique_id=28951175 instance=ExtResource("2_u5mqg")]
+position = Vector2(1668, 18)
+rotation = 3.1415925
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1611148667]
+zoom = Vector2(0.4, 0.4)
+
+[node name="Button" type="Button" parent="." unique_id=704757258]
+offset_left = -168.0
+offset_top = 1036.0
+offset_right = 165.0
+offset_bottom = 1250.0
+theme_override_font_sizes/font_size = 75
+text = "Summon
+Monster!"
+
+[node name="End Turn" type="Button" parent="." unique_id=996849011]
+offset_left = 250.0
+offset_top = 1036.0
+offset_right = 583.0
+offset_bottom = 1250.0
+theme_override_font_sizes/font_size = 75
+text = "End Turn"
+
+[node name="Attack_defend" type="Button" parent="." unique_id=671536044]
+offset_left = -585.0
+offset_top = 1036.0
+offset_right = -251.0
+offset_bottom = 1250.0
+theme_override_font_sizes/font_size = 75
+text = "Attack"
+
+[node name="START" type="Button" parent="." unique_id=663304076]
+offset_left = -282.0
+offset_top = -109.0
+offset_right = 306.0
+offset_bottom = 105.0
+theme_override_font_sizes/font_size = 95
+text = "START GAME"
+
+[node name="Cost Stuff" type="Node2D" parent="." unique_id=1543909967]
+
+[node name="Button1" type="Button" parent="Cost Stuff" unique_id=162533796]
+visible = false
+offset_left = -1124.0
+offset_top = 742.0
+offset_right = -791.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "1"
+
+[node name="Button2" type="Button" parent="Cost Stuff" unique_id=1810864535]
+visible = false
+offset_left = -747.0
+offset_top = 742.0
+offset_right = -414.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "2"
+
+[node name="Button3" type="Button" parent="Cost Stuff" unique_id=417331345]
+visible = false
+offset_left = -370.0
+offset_top = 742.0
+offset_right = -37.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "3"
+
+[node name="Button7" type="Button" parent="Cost Stuff" unique_id=1456181722]
+visible = false
+offset_left = -1124.0
+offset_top = 485.0
+offset_right = -791.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "7"
+
+[node name="Button8" type="Button" parent="Cost Stuff" unique_id=1166321104]
+visible = false
+offset_left = -747.0
+offset_top = 485.0
+offset_right = -414.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "8"
+
+[node name="Button9" type="Button" parent="Cost Stuff" unique_id=1652918063]
+visible = false
+offset_left = -370.0
+offset_top = 485.0
+offset_right = -37.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "9"
+
+[node name="Button4" type="Button" parent="Cost Stuff" unique_id=1801672837]
+visible = false
+offset_left = 43.0
+offset_top = 742.0
+offset_right = 376.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "4"
+
+[node name="Button5" type="Button" parent="Cost Stuff" unique_id=1185616824]
+visible = false
+offset_left = 420.0
+offset_top = 742.0
+offset_right = 753.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "5"
+
+[node name="Button6" type="Button" parent="Cost Stuff" unique_id=559523060]
+visible = false
+offset_left = 797.0
+offset_top = 742.0
+offset_right = 1130.0
+offset_bottom = 956.0
+theme_override_font_sizes/font_size = 75
+text = "6"
+
+[node name="Button10" type="Button" parent="Cost Stuff" unique_id=795734821]
+visible = false
+offset_left = 43.0
+offset_top = 485.0
+offset_right = 376.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "10"
+
+[node name="Button11" type="Button" parent="Cost Stuff" unique_id=1154363507]
+visible = false
+offset_left = 420.0
+offset_top = 485.0
+offset_right = 753.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "11"
+
+[node name="Button12" type="Button" parent="Cost Stuff" unique_id=350255248]
+visible = false
+offset_left = 797.0
+offset_top = 485.0
+offset_right = 1130.0
+offset_bottom = 699.0
+theme_override_font_sizes/font_size = 75
+text = "12"
+
+[node name="Turn Label" type="Label" parent="." unique_id=468229071]
+offset_left = -168.0
+offset_top = -1265.0
+offset_right = 174.0
+offset_bottom = -1128.0
+theme_override_font_sizes/font_size = 100
+text = "TURN: 1"
+
+[node name="No Defence" type="Button" parent="." unique_id=1083918783]
+visible = false
+offset_left = -293.0
+offset_top = 704.0
+offset_right = 295.0
+offset_bottom = 918.0
+theme_override_font_sizes/font_size = 95
+text = "No Defense"
+
+[node name="Win_Label" type="Label" parent="." unique_id=1892639558]
+visible = false
+offset_left = -628.0
+offset_top = -725.0
+offset_right = 630.0
+offset_bottom = -520.0
+theme_override_font_sizes/font_size = 150
+text = "PLAYER 1 WINS!!!!"
+
+[connection signal="attack" from="Player" to="." method="attack"]
+[connection signal="defend" from="Player" to="." method="defend"]
+[connection signal="attack" from="Player2" to="." method="attack"]
+[connection signal="defend" from="Player2" to="." method="defend"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="End Turn" to="." method="end_turn"]
+[connection signal="pressed" from="Attack_defend" to="." method="_on_attack_defend_pressed"]
+[connection signal="pressed" from="START" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Cost Stuff/Button1" to="." method="_on_cost_pressed" binds= [1]]
+[connection signal="pressed" from="Cost Stuff/Button2" to="." method="_on_cost_pressed" binds= [2]]
+[connection signal="pressed" from="Cost Stuff/Button3" to="." method="_on_cost_pressed" binds= [3]]
+[connection signal="pressed" from="Cost Stuff/Button7" to="." method="_on_cost_pressed" binds= [7]]
+[connection signal="pressed" from="Cost Stuff/Button8" to="." method="_on_cost_pressed" binds= [8]]
+[connection signal="pressed" from="Cost Stuff/Button9" to="." method="_on_cost_pressed" binds= [9]]
+[connection signal="pressed" from="Cost Stuff/Button4" to="." method="_on_cost_pressed" binds= [4]]
+[connection signal="pressed" from="Cost Stuff/Button5" to="." method="_on_cost_pressed" binds= [5]]
+[connection signal="pressed" from="Cost Stuff/Button6" to="." method="_on_cost_pressed" binds= [6]]
+[connection signal="pressed" from="Cost Stuff/Button10" to="." method="_on_cost_pressed" binds= [10]]
+[connection signal="pressed" from="Cost Stuff/Button11" to="." method="_on_cost_pressed" binds= [11]]
+[connection signal="pressed" from="Cost Stuff/Button12" to="." method="_on_cost_pressed" binds= [12]]
+[connection signal="pressed" from="No Defence" to="." method="no_defence"]
